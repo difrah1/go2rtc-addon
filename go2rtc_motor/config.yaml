@@ -1,0 +1,13 @@
+name: go2rtc motor
+description: go2rtc 1.11.0 with pan and tilt for Xiaomi cameras
+version: 1.11.0-motor1
+slug: go2rtc_motor
+arch: [ amd64, aarch64 ]
+init: false
+startup: system
+boot: manual
+host_network: true
+ingress: true
+ingress_port: 1984
+panel_icon: mdi:camera-wireless
+map: [ "config:rw", "media", "ssl" ]
